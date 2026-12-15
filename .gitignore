@@ -1,6 +1,5 @@
-# Local exam PDF and generated report
+# Local exam PDF
 EvalFinal.pdf
-INFORME_FINAL_DAW.pdf
 *.tmp
 
 # Environment variables
